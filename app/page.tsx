@@ -6,12 +6,12 @@ const P = "+201038489754"
 const PD = "0103 848 9754"
 const PI = "01038489754"
 const WN = "201038489754"
-const WK = "2c38c951-d47c-4dce-9436-2bae1a7be722"
+const WK = "c6ab92b0-272a-4bd5-873c-35d5762fc76c"
 
 const PHONE = P
 const WA = `https://wa.me/${WN}`
 const WEB3_KEY = WK
-const CC_EMAIL = "info@nurlinebrokerage.com"
+const CC_EMAIL = "apkzoz85@gmail.com"
 
 const STATS = [
   { val: "294", label: "فدان" },
