@@ -48,7 +48,7 @@ const LOCATION_ITEMS = [
 function trackLead(label: string) {
   try {
     if (typeof window !== "undefined" && (window as any).gtag) {
-      (window as any).gtag("event", "conversion", { send_to: "AW-XXXXXXXXXX/FORM_LABEL_HERE", value: 1.0, currency: "EGP" })
+      (window as any).gtag("event", "conversion", { send_to: "AW-17039137293/1nOoCPCP8M4cEI208rw_", value: 1.0, currency: "USD" })
     }
   } catch { }
 }
@@ -56,7 +56,7 @@ function trackLead(label: string) {
 function trackWhatsApp() {
   try {
     if (typeof window !== "undefined" && (window as any).gtag) {
-      (window as any).gtag("event", "conversion", { send_to: "AW-XXXXXXXXXX/WA_LABEL_HERE", value: 1.0, currency: "EGP" })
+      (window as any).gtag("event", "conversion", { send_to: "AW-17039137293/BXZCCMys884cEI208rw_", value: 1.0, currency: "USD" })
     }
   } catch { }
 }
@@ -64,7 +64,7 @@ function trackWhatsApp() {
 function trackCall() {
   try {
     if (typeof window !== "undefined" && (window as any).gtag) {
-      (window as any).gtag("event", "conversion", { send_to: "AW-XXXXXXXXXX/CALL_LABEL_HERE", value: 1.0, currency: "EGP" })
+      (window as any).gtag("event", "conversion", { send_to: "AW-17039137293/i2fxCMms884cEI208rw_", value: 1.0, currency: "USD" })
     }
   } catch { }
 }

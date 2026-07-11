@@ -18,14 +18,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="ar" dir="rtl" suppressHydrationWarning>
       <head>
         {/* Google Ads gtag — replace AW-XXXXXXXXXX with your tag */}
-        <script async src="https://www.googletagmanager.com/gtag/js?id=AW-XXXXXXXXXX" />
+        <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17039137293" />
         <script
           dangerouslySetInnerHTML={{
             __html: `
               window.dataLayer = window.dataLayer || [];
               function gtag(){dataLayer.push(arguments);}
               gtag('js', new Date());
-              gtag('config', 'AW-XXXXXXXXXX');
+              gtag('config', 'AW-17039137293');
             `,
           }}
         />
